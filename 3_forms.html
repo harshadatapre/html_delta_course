@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <button>Hello</button>  <!--noting happens because it is outside the form-->
+    <form action="/action">
+        <input>
+        <br>
+
+        <label>
+            Username
+            <input type="text" placeholder="Enter Username">
+        </label>
+        
+        <br>
+
+        <!-- classical approach -->
+        <div>
+            <label for="password" >Password</label>
+            <input type="password" placeholder="Enter Password" id="password">
+        </div>
+        
+        Number
+        <input type="number">
+        <br>
+
+        <div>
+            Time
+            <input type="time">
+        </div>
+        
+        <!-- button -->
+        <button>Submit</button> <!--it goes to anything which is written in action attribute-->
+
+        <!-- three types of buttons -->
+        <button type="submit">Submit</button>
+        <button type="button">Button</button>    <!--but by default, it's also submits the information -->
+        <button type="reset">Reset</button>
+        <br>
+
+        <!-- button using input -->
+        <input type="button" value="click me">
+        <input type="submit">
+    </form>
+</body>
+</html>
